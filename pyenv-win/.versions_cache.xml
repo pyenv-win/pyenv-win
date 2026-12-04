@@ -4742,6 +4742,12 @@
 		<zipRootDir>pypy2.7-v8.0.1-win64</zipRootDir>
 	</version>
 	<version x64="true" webInstall="false" msi="false">
+		<code>pypy2.7-v8.1.1-win64</code>
+		<file>pypy2.7-v8.1.1-win64.zip</file>
+		<URL>https://downloads.python.org/pypy/pypy2.7-v8.1.1-win64.zip</URL>
+		<zipRootDir>pypy2.7-v8.1.1-win64</zipRootDir>
+	</version>
+	<version x64="true" webInstall="false" msi="false">
 		<code>pypy3.7-v7.3.4-win64</code>
 		<file>pypy3.7-v7.3.4-win64.zip</file>
 		<URL>https://downloads.python.org/pypy/pypy3.7-v7.3.4-win64.zip</URL>
@@ -4974,6 +4980,12 @@
 		<file>pypy3.12-v8.0.1-win64.zip</file>
 		<URL>https://downloads.python.org/pypy/pypy3.12-v8.0.1-win64.zip</URL>
 		<zipRootDir>pypy3.12-v8.0.1-win64</zipRootDir>
+	</version>
+	<version x64="true" webInstall="false" msi="false">
+		<code>pypy3.12-v8.1.1-win64</code>
+		<file>pypy3.12-v8.1.1-win64.zip</file>
+		<URL>https://downloads.python.org/pypy/pypy3.12-v8.1.1-win64.zip</URL>
+		<zipRootDir>pypy3.12-v8.1.1-win64</zipRootDir>
 	</version>
 	<version x64="true" webInstall="false" msi="false">
 		<code>graalpy-23.1.0-windows-amd64</code>
