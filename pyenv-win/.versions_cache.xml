@@ -4346,6 +4346,21 @@
 		<URL>https://www.python.org/ftp/python/3.14.10/python-3.14.10-amd64.exe</URL>
 	</version>
 	<version x64="false" webInstall="false" msi="false">
+		<code>3.14.11-win32</code>
+		<file>python-3.14.11.exe</file>
+		<URL>https://www.python.org/ftp/python/3.14.11/python-3.14.11.exe</URL>
+	</version>
+	<version x64="true" webInstall="false" msi="false">
+		<code>3.14.11-arm</code>
+		<file>python-3.14.11-arm64.exe</file>
+		<URL>https://www.python.org/ftp/python/3.14.11/python-3.14.11-arm64.exe</URL>
+	</version>
+	<version x64="true" webInstall="false" msi="false">
+		<code>3.14.11</code>
+		<file>python-3.14.11-amd64.exe</file>
+		<URL>https://www.python.org/ftp/python/3.14.11/python-3.14.11-amd64.exe</URL>
+	</version>
+	<version x64="false" webInstall="false" msi="false">
 		<code>3.15.0a1-win32</code>
 		<file>python-3.15.0a1.exe</file>
 		<URL>https://www.python.org/ftp/python/3.15.0/python-3.15.0a1.exe</URL>
@@ -4615,6 +4630,21 @@
 		<file>python-3.15.2-amd64.exe</file>
 		<URL>https://www.python.org/ftp/python/3.15.2/python-3.15.2-amd64.exe</URL>
 	</version>
+	<version x64="false" webInstall="false" msi="false">
+		<code>3.15.3-win32</code>
+		<file>python-3.15.3.exe</file>
+		<URL>https://www.python.org/ftp/python/3.15.3/python-3.15.3.exe</URL>
+	</version>
+	<version x64="true" webInstall="false" msi="false">
+		<code>3.15.3-arm</code>
+		<file>python-3.15.3-arm64.exe</file>
+		<URL>https://www.python.org/ftp/python/3.15.3/python-3.15.3-arm64.exe</URL>
+	</version>
+	<version x64="true" webInstall="false" msi="false">
+		<code>3.15.3</code>
+		<file>python-3.15.3-amd64.exe</file>
+		<URL>https://www.python.org/ftp/python/3.15.3/python-3.15.3-amd64.exe</URL>
+	</version>
 	<version x64="true" webInstall="false" msi="false">
 		<code>pypy2.7-v7.3.4-win64</code>
 		<file>pypy2.7-v7.3.4-win64.zip</file>
@@ -4740,6 +4770,12 @@
 		<file>pypy2.7-v8.0.1-win64.zip</file>
 		<URL>https://downloads.python.org/pypy/pypy2.7-v8.0.1-win64.zip</URL>
 		<zipRootDir>pypy2.7-v8.0.1-win64</zipRootDir>
+	</version>
+	<version x64="true" webInstall="false" msi="false">
+		<code>pypy2.7-v8.1.1-win64</code>
+		<file>pypy2.7-v8.1.1-win64.zip</file>
+		<URL>https://downloads.python.org/pypy/pypy2.7-v8.1.1-win64.zip</URL>
+		<zipRootDir>pypy2.7-v8.1.1-win64</zipRootDir>
 	</version>
 	<version x64="true" webInstall="false" msi="false">
 		<code>pypy3.7-v7.3.4-win64</code>
@@ -4974,6 +5010,12 @@
 		<file>pypy3.12-v8.0.1-win64.zip</file>
 		<URL>https://downloads.python.org/pypy/pypy3.12-v8.0.1-win64.zip</URL>
 		<zipRootDir>pypy3.12-v8.0.1-win64</zipRootDir>
+	</version>
+	<version x64="true" webInstall="false" msi="false">
+		<code>pypy3.12-v8.1.1-win64</code>
+		<file>pypy3.12-v8.1.1-win64.zip</file>
+		<URL>https://downloads.python.org/pypy/pypy3.12-v8.1.1-win64.zip</URL>
+		<zipRootDir>pypy3.12-v8.1.1-win64</zipRootDir>
 	</version>
 	<version x64="true" webInstall="false" msi="false">
 		<code>graalpy-23.1.0-windows-amd64</code>
